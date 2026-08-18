@@ -1,8 +1,7 @@
 # Corpus PAU Catalunya
 
-Exámenes y soluciones de las PAU de Catalunya descargados de
-[examenesdepau.com](https://www.examenesdepau.com/examenes/catalunya/), para las
-seis materias que pide el acceso a kinesiología.
+Este script permite crear un corpus de exámenes y soluciones de las PAU, descargados de
+[examenesdepau.com](https://www.examenesdepau.com/).
 
 ## Uso
 
