@@ -1,4 +1,4 @@
-# Corpus PAU Catalunya
+# Corpus PAU
 
 Este script permite crear un corpus de exámenes y soluciones de las PAU, descargados de
 [examenesdepau.com](https://www.examenesdepau.com/).
