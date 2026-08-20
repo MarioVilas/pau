@@ -1,0 +1,32 @@
+# Copia este archivo a config.toml y edita tu seleccion.
+# config.toml esta en .gitignore: es tuyo, no se publica.
+#
+# Todo lo de aca se puede pisar desde la linea de comandos.
+# Precedencia: argumentos > config.toml > valores por defecto.
+
+# Slugs de comunidad. Ver:  python3 scrape_pau.py --listar-comunidades
+comunidades = ["catalunya"]
+
+# Slugs de materia. Ver:
+#   python3 scrape_pau.py --comunidades catalunya --listar-materias
+#
+# Ojo: el slug no siempre se parece al nombre oficial. Por ejemplo, en
+# Catalunya "filosofia" es Historia de la Filosofia, y "lengua-y-literatura"
+# es Lengua Castellana y Literatura.
+materias = [
+    "biologia",
+    "filosofia",
+    "fisica",
+    "italiano",
+    "lengua-y-literatura",
+    "matematicas-aplicadas",
+]
+
+# Rango de años (inclusive). Quitalos para bajar todo lo que haya.
+desde_anio = 2000
+hasta_anio = 2025
+
+# Descargas concurrentes y pausa entre peticiones, en segundos.
+# Bajar jobs o subir pausa es mas amable con el servidor.
+jobs = 3
+pausa = 0.5
