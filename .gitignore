@@ -6,6 +6,10 @@ corpus/
 index/
 .cache/
 
+# El trabajo sobre el corpus tampoco: es obra derivada de material ajeno, y es
+# privado. El repo publica la herramienta, no lo que se estudia con ella.
+estudio/
+
 __pycache__/
 *.pyc
 .venv/
